@@ -1,4 +1,4 @@
-recipe_version: 13
+recipe_version: 14
 package:
   name: helium-browser
   version: 0.22.5.1
@@ -14,7 +14,7 @@ binary:
   additional_urls: []
   sha256: "5bac0c6c6ac2c73ff6d2322f7e5d71828500be810450a91093719ea64487a5df"
   bin_install_steps:
-    - flatpak install ~/.irun/tnp/helium-0.22.5.1-x86_64.flatpak
+    - flatpak install ~/.irun/tmp/helium-0.22.5.1-x86_64.flatpak
 
 dependencies:
   runtime:
