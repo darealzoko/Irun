@@ -1,4 +1,4 @@
-recipe_version: 12
+recipe_version: 13
 package:
   name: helium-browser
   version: 0.22.5.1
@@ -10,48 +10,11 @@ package:
 install_method: "binary"
 
 binary:
-  url: "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64_linux.tar.xz"
+  url: "https://github.com/ShyVortex/helium-flatpak/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.flatpak"
   additional_urls: []
-  sha256: "2d5ba1e03c4da061de9adf2b714b967ab55b7b017b37cd93080fdb97c0038886"
+  sha256: "5bac0c6c6ac2c73ff6d2322f7e5d71828500be810450a91093719ea64487a5df"
   bin_install_steps:
-    - "mkdir -p ~/.irun/pkg/helium-browser/bin/"
-    - "tar -xJf helium-0.22.5.1-x86_64_linux.tar.xz -C ~/.irun/pkg/helium-browser/bin/"
-    - |
-      mkdir -p ~/.local/share/applications ~/.local/share/icons
-      cp ~/.irun/pkg/helium-browser/bin/helium-0.22.5.1-x86_64_linux/product_logo_256.png ~/.local/share/icons/helium.png
-      cat > ~/.local/share/applications/helium-browser.desktop <<'EOF'
-      [Desktop Entry]
-      Version=1.0
-      Name=Helium
-      GenericName=Web Browser
-      GenericName[fr]=Navigateur Web
-      Comment=Access the Internet
-      Comment[fr]=Accéder à Internet
-      Exec="~/.local/bin/helium"
-      StartupNotify=true
-      Terminal=false
-      Icon=helium
-      Type=Application
-      Categories=Network;WebBrowser;
-      StartupWMClass=helium-browser
-      MimeType=application/pdf;application/rdf+xml;application/rss+xml;application/xhtml+xml;application/xhtml_xml;application/xml;image/gif;image/jpeg;image/png;image/webp;text/html;text/xml;x-scheme-handler/http;x-scheme-handler/https;
-      Actions=new-window;new-private-window;
-
-      [Desktop Action new-window]
-      Name=New Window
-      Name[fr]=Nouvelle fenêtre
-      Exec="~/.local/bin/helium"
-
-      [Desktop Action new-private-window]
-      Name=New Incognito Window
-      Name[fr]=Nouvelle fenêtre de navigation privée
-      Exec="~/.local/bin/helium --incognito"
-      EOF
-      chmod 644 ~/.local/share/applications/helium-browser.desktop
-      update-desktop-database ~/.local/share/applications/
-      desktop-file-validate ~/.local/share/applications/helium-browser.desktop
-    - "if [ -e ~/.local/bin/helium ]; then sudo rm -f ~/.local/bin/helium; fi"
-    - "sudo ln -s ~/.irun/pkg/helium-browser/bin/helium-0.22.5.1-x86_64_linux/helium ~/.local/bin/helium"
+    - flatpak install ~/.irun/tnp/helium-0.22.5.1-x86_64.flatpak
 
 dependencies:
   runtime:
