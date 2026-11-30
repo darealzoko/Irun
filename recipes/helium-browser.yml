@@ -1,5 +1,5 @@
 
-recipe_version: 8
+recipe_version: 9
 package:
   name: helium-browser
   version: 0.22.1.1
@@ -28,7 +28,7 @@ binary:
       GenericName[fr]=Navigateur Web
       Comment=Access the Internet
       Comment[fr]=Accéder à Internet
-      Exec=$HOME/.local/bin/helium %U
+      Exec="$HOME/.local/bin/helium %U"
       StartupNotify=true
       Terminal=false
       Icon=helium
@@ -41,18 +41,18 @@ binary:
       [Desktop Action new-window]
       Name=New Window
       Name[fr]=Nouvelle fenêtre
-      Exec=$HOME/.local/bin/helium
+      Exec="$HOME/.local/bin/helium"
 
       [Desktop Action new-private-window]
       Name=New Incognito Window
       Name[fr]=Nouvelle fenêtre de navigation privée
-      Exec=$HOME/.local/bin/helium --incognito
+      Exec="$HOME/.local/bin/helium --incognito"
       EOF
       chmod 644 ~/.local/share/applications/helium-browser.desktop
       update-desktop-database ~/.local/share/applications/
       desktop-file-validate ~/.local/share/applications/helium-browser.desktop
-    - "if [ -e $HOME/.local/bin/helium ]; then sudo rm -f $HOME/.local/bin/helium; fi"
-    - "sudo ln -s ~/.irun/pkg/helium-browser/bin/helium-0.22.1.1-x86_64_linux/helium $HOME/.local/bin/helium"
+    - "if [ -e ~/.local/bin/helium ]; then sudo rm -f ~/.local/bin/helium; fi"
+    - "sudo ln -s ~/.irun/pkg/helium-browser/bin/helium-0.22.1.1-x86_64_linux/helium ~/.local/bin/helium"
 
 dependencies:
   runtime:
