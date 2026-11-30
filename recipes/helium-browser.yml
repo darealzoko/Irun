@@ -1,4 +1,4 @@
-recipe_version: 10
+recipe_version: 11
 package:
   name: helium-browser
   version: 0.22.5.1
