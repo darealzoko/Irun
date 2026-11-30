@@ -1,4 +1,4 @@
-recipe_version: 11
+recipe_version: 12
 package:
   name: helium-browser
   version: 0.22.5.1
@@ -27,7 +27,7 @@ binary:
       GenericName[fr]=Navigateur Web
       Comment=Access the Internet
       Comment[fr]=Accéder à Internet
-      Exec="~/.local/bin/helium %U"
+      Exec="~/.local/bin/helium"
       StartupNotify=true
       Terminal=false
       Icon=helium
