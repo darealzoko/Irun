@@ -2,7 +2,7 @@
 recipe_version: 9
 package:
   name: helium-browser
-  version: 0.22.1.1
+  version: 0.22.5.1
   description: A lightweight browser based on Chromium
   author: "Imput | Irun Official"
   id: "aaaa.0000.aaaa.0002"
@@ -11,15 +11,15 @@ package:
 install_method: "binary"
 
 binary:
-  url: "https://github.com/imputnet/helium-linux/releases/download/0.22.1.1/helium-0.22.1.1-x86_64_linux.tar.xz"
+  url: "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-arm64_linux.tar.xz"
   additional_urls: []
   sha256: "e415898b51bf1c41d6bd7d44027776c99bf36d9e0ee7416c1d8bf0de53b6ea0c"
   bin_install_steps:
     - "mkdir -p ~/.irun/pkg/helium-browser/bin/"
-    - "tar -xJf helium-0.22.1.1-x86_64_linux.tar.xz -C ~/.irun/pkg/helium-browser/bin/"
+    - "tar -xJf helium-0.22.5.1-x86_64_linux.tar.xz -C ~/.irun/pkg/helium-browser/bin/"
     - |
       mkdir -p ~/.local/share/applications ~/.local/share/icons
-      cp ~/.irun/pkg/helium-browser/bin/helium-0.22.1.1-x86_64_linux/product_logo_256.png ~/.local/share/icons/helium.png
+      cp ~/.irun/pkg/helium-browser/bin/helium-0.22.5.1-x86_64_linux/product_logo_256.png ~/.local/share/icons/helium.png
       cat > ~/.local/share/applications/helium-browser.desktop <<'EOF'
       [Desktop Entry]
       Version=1.0
@@ -52,7 +52,7 @@ binary:
       update-desktop-database ~/.local/share/applications/
       desktop-file-validate ~/.local/share/applications/helium-browser.desktop
     - "if [ -e ~/.local/bin/helium ]; then sudo rm -f ~/.local/bin/helium; fi"
-    - "sudo ln -s ~/.irun/pkg/helium-browser/bin/helium-0.22.1.1-x86_64_linux/helium ~/.local/bin/helium"
+    - "sudo ln -s ~/.irun/pkg/helium-browser/bin/helium-0.22.5.1-x86_64_linux/helium ~/.local/bin/helium"
 
 dependencies:
   runtime:
