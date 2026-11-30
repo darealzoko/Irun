@@ -10,9 +10,9 @@ package:
 install_method: "binary"
 
 binary:
-  url: "https://github.com/chromium-linux-tarballs/chromium-tarballs/releases/download/158.0.8127.88/chromium-158.0.8127.88-linux.tar.xz"
+  url: ""
   additional_urls: []
-  sha256: "603f9ff4a42f7242fdcb2294f98e0ba2eee0486c141c4cc471d82f223d4e5cba"
+  sha256: ""
   bin_install_steps:
     - flatpak install org.chromium.Chromium
 
