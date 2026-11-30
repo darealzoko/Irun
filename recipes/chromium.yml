@@ -1,0 +1,21 @@
+recipe_version: 1
+package:
+  name: chromium
+  version: 0.22.5.1
+  description: A lightweight browser that serves as a base for Chrome
+  author: "Google | Irun Official"
+  id: "aaaa.0000.aaaa.0013"
+  recipe_path: "~/.irun/pkg/chromium/chromium.yml"
+
+install_method: "binary"
+
+binary:
+  url: "https://github.com/chromium-linux-tarballs/chromium-tarballs/releases/download/158.0.8127.88/chromium-158.0.8127.88-linux.tar.xz"
+  additional_urls: []
+  sha256: "603f9ff4a42f7242fdcb2294f98e0ba2eee0486c141c4cc471d82f223d4e5cba"
+  bin_install_steps:
+    -
+
+dependencies:
+  runtime:
+    - "flatpak"
