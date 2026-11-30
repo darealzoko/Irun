@@ -38,6 +38,7 @@ Before using or creating recipes with Irun, make sure your system has the follow
 - python3
 - python-yaml (or PyYAML)
 - git
+- desktop-file-utils
 
 ## Recommended Build Environment
 - cmake
@@ -59,6 +60,7 @@ Before using or creating recipes with Irun, make sure your system has the follow
 - git
 - tar
 - unzip
+- desktop-file-utils
 
 ---
 
