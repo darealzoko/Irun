@@ -10,7 +10,7 @@ package:
 install_method: "binary"
 
 binary:
-  url: ""
+  url: "https://google.com"
   additional_urls: []
   sha256: ""
   bin_install_steps:
