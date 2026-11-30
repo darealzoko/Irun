@@ -1,5 +1,4 @@
-
-recipe_version: 9
+recipe_version: 10
 package:
   name: helium-browser
   version: 0.22.5.1
@@ -11,9 +10,9 @@ package:
 install_method: "binary"
 
 binary:
-  url: "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-arm64_linux.tar.xz"
+  url: "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64_linux.tar.xz"
   additional_urls: []
-  sha256: "e415898b51bf1c41d6bd7d44027776c99bf36d9e0ee7416c1d8bf0de53b6ea0c"
+  sha256: "2d5ba1e03c4da061de9adf2b714b967ab55b7b017b37cd93080fdb97c0038886"
   bin_install_steps:
     - "mkdir -p ~/.irun/pkg/helium-browser/bin/"
     - "tar -xJf helium-0.22.5.1-x86_64_linux.tar.xz -C ~/.irun/pkg/helium-browser/bin/"
