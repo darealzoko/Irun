@@ -16,7 +16,6 @@ dependencies:
   flatpak-repo:
     - "flathub"
   flatpak:
-    - "org.freedesktop.Platform"
-    - "org.freedesktop.Sdk"
+    - ""
   runtime:
     - "flatpak"
