@@ -7,6 +7,13 @@
       "last_refresh_recipe_version": "",
       "is_installed": ""
     },
+    "notys-beta": {
+      "name": "Notys-Beta",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
     "kate": {
       "name": "kate",
       "last_refresh_version": "",
@@ -37,6 +44,48 @@
     },
     "vlc": {
       "name": "vlc",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "nvim": {
+      "name": "nvim",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "rustup": {
+      "name": "rustup",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "zig": {
+      "name": "zig",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "chromium": {
+      "name": "chromium",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "cmake": {
+      "name": "cmake",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "curl": {
+      "name": "curl",
       "last_refresh_version": "",
       "installed_recipe_version": "",
       "last_refresh_recipe_version": "",
