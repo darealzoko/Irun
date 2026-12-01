@@ -1,4 +1,4 @@
-recipe_version: 3
+recipe_version: 4
 package:
   name: chromium
   version: 158.0.0
