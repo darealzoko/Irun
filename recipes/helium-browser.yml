@@ -7,15 +7,16 @@ package:
   id: "aaaa.0000.aaaa.0002"
   recipe_path: "~/.irun/pkg/helium-browser/helium-browser.yml"
 
-install_method: "binary"
+install_method: "flatpak"
 
-binary:
-  url: "https://github.com/ShyVortex/helium-flatpak/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.flatpak"
-  additional_urls: []
-  sha256: "5bac0c6c6ac2c73ff6d2322f7e5d71828500be810450a91093719ea64487a5df"
-  bin_install_steps:
-    - flatpak install ~/.irun/tmp/helium-0.22.5.1-x86_64.flatpak
+flatpak:
+  package: "" # you can leave this empty if you don't use normal flatpak repo
+  custom-url: "https://github.com/ShyVortex/helium-flatpak/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.flatpak" # this line is optional to write, but when it's written, it will be used instead of the package name above and it will download the link in ~/.irun/tmp and execute a flatpak install ~/.irun/tmp/mypackage.flatpak
 
 dependencies:
+  flatpak-repo:
+    - "flathub"
+  flatpak:
+    - ""
   runtime:
-    - "tar"
+    - "flatpak"
