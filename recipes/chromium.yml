@@ -1,21 +1,22 @@
-recipe_version: 2
+recipe_version: 3
 package:
   name: chromium
-  version: 0.22.5.1
+  version: 158.0.0
   description: A lightweight browser that serves as a base for Chrome
   author: "Google | Irun Official"
   id: "aaaa.0000.aaaa.0013"
   recipe_path: "~/.irun/pkg/chromium/chromium.yml"
 
-install_method: "binary"
+install_method: "flatpak"
 
-binary:
-  url: "https://google.com"
-  additional_urls: []
-  sha256: ""
-  bin_install_steps:
-    - flatpak install org.chromium.Chromium
+flatpak:
+  package: "org.chromium.Chromium"
 
 dependencies:
+  flatpak-repo:
+    - "flathub"
+  flatpak:
+    - "org.freedesktop.Platform"
+    - "org.freedesktop.Sdk"
   runtime:
     - "flatpak"
