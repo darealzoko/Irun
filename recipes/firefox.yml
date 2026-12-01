@@ -1,7 +1,7 @@
-recipe_version: 10
+recipe_version: 11
 package:
   name: firefox
-  version: 160.0
+  version: 161.0
   description: "Firefox Browser, by Mozilla."
   author: "Mozilla | Irun Official"
   id: "aaaa.0000.aaaa.0005"
@@ -20,7 +20,3 @@ binary:
     - "if [ -e /usr/local/bin/firefox ]; then sudo rm -f /usr/local/bin/firefox; fi"
     - "sudo ln -s ~/.irun/pkg/firefox/bin/firefox /usr/local/bin/firefox"
 dependencies:
-  runtime:
-    - ""
-  build:
-    - ""
