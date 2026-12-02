@@ -1,6 +1,6 @@
 recipe_version: 1
 package:
-  name: firefox
+  name: firefox-flatpak
   version: 161.0.0
   description: A lightweight browser that serves as a base for many firefox based browsers
   author: "Mozilla | Irun Official"
