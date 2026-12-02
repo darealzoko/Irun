@@ -1,4 +1,4 @@
-recipe_version: 4
+recipe_version: 5
 package:
   name: "discord"
   version: "1.0.171"
@@ -10,18 +10,19 @@ package:
 install_method: "binary"
 
 binary:
-  #url: "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=linux&arch=x64&format=pkg.tar.zst"
-  url: "https://archlinux.pkgs.org/rolling/archlinux-extra-x86_64/Discord.pkg.tar.zst"
+  url: "https://discordapp.com/api/download/stable?platform=linux&format=tar.gz"
   addtional_urls: []
   sha256: ""
   bin_install_steps:
     - mkdir -p -v ~/.local/bin
     - mkdir -p -v ~/.local/share/applications
+    - mkdir -p -v ~/.local/share/icons
     - cd ~/.irun/tmp
-    - tar -xf Discord.pkg.tar.zst
-    - cp Discord.pkg/usr/share/discord ~/.local/bin/discord
-    - cp Discord.pkg/usr/share/updater_bootstrap ~/.local/bin/updater_bootstrap
-    - cp Discord.pkg/usr/share/applications/discord.desktop ~/.local/share/applications/discord.desktop
+    - tar -xf Discord.tar.gz
+    - cp Discord/discord ~/.local/bin/discord
+    - cp Discord/updater_bootstrap ~/.local/bin/updater_bootstrap
+    - cp Discord/discord.desktop ~/.local/share/applications/discord.desktop
+    - cp Discord/discord.png ~/.local/share/icons/discord.png
 
 dependencies:
   runtime:
