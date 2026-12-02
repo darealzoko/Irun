@@ -1,4 +1,4 @@
-recipe_version: 6
+recipe_version: 7
 package:
   name: "discord"
   version: "1.0.171"
@@ -10,7 +10,7 @@ package:
 install_method: "binary"
 
 binary:
-  url: "google.com"
+  url: "https://google.com"
   addtional_urls: []
   sha256: ""
   bin_install_steps:
