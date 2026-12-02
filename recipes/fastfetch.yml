@@ -24,8 +24,6 @@ source:
     - "sudo ln -s ~/.irun/pkg/fastfetch/bin/fastfetch $HOME/.local/bin/fastfetch"
 
 dependencies:
-  runtime:
-    - ""
   build:
     - "CMake"
     - "vulkan-headers"
