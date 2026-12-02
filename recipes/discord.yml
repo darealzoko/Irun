@@ -1,4 +1,4 @@
-recipe_version: 3
+recipe_version: 4
 package:
   name: "discord"
   version: "1.0.171"
@@ -11,7 +11,7 @@ install_method: "binary"
 
 binary:
   #url: "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=linux&arch=x64&format=pkg.tar.zst"
-  url: "https://stable.d2.discordapp.net/distro/app/stable/linux/x64/1.0.171/Discord.pkg.tar.zst"
+  url: "https://archlinux.pkgs.org/rolling/archlinux-extra-x86_64/Discord.pkg.tar.zst"
   addtional_urls: []
   sha256: ""
   bin_install_steps:
