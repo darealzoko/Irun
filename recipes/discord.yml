@@ -1,0 +1,19 @@
+recipe_version: 1
+package:
+  name: "discord"
+  version: "1.0.172"
+  description: "Talk, play and hang out."
+  author: "Discord | Irun Official"
+  id: "aaaa.0000.aaaa.0015"
+  recipe_path: "~/.irun/pkg/discord/recipe.yml"
+
+install_method: "flatpak"
+
+flatpak:
+  package: "com.discordapp.Discord"
+
+dependencies:
+  flatpak-repo:
+    - "flathub"
+  runtime:
+    - "flatpak"
