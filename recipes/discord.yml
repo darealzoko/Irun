@@ -1,4 +1,4 @@
-recipe_version: 5
+recipe_version: 6
 package:
   name: "discord"
   version: "1.0.171"
@@ -10,10 +10,11 @@ package:
 install_method: "binary"
 
 binary:
-  url: "https://discordapp.com/api/download/stable?platform=linux&format=tar.gz"
+  url: "google.com"
   addtional_urls: []
   sha256: ""
   bin_install_steps:
+    - wget "https://discordapp.com/api/download/canary?platform=linux&format=tar.gz" -O Discord.tar.gz
     - mkdir -p -v ~/.local/bin
     - mkdir -p -v ~/.local/share/applications
     - mkdir -p -v ~/.local/share/icons
