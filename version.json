@@ -104,6 +104,20 @@
       "installed_recipe_version": "",
       "last_refresh_recipe_version": "",
       "is_installed": ""
+    },
+    "discord": {
+      "name": "discord",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
+    },
+    "spotify-flatpak": {
+      "name": "spotify-flatpak",
+      "last_refresh_version": "",
+      "installed_recipe_version": "",
+      "last_refresh_recipe_version": "",
+      "is_installed": ""
     }
   }
 }
