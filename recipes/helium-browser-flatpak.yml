@@ -1,6 +1,6 @@
 recipe_version: 15
 package:
-  name: helium-browser
+  name: helium-browser-flatpak
   version: 0.22.5.1
   description: A lightweight browser based on Chromium
   author: "Imput | Irun Official"
