@@ -1,0 +1,19 @@
+recipe_version: 1
+package:
+  name: spotify-flatpak
+  version: 1.2.95.453
+  description: Listen to music
+  author: "Spotify | Irun Official"
+  id: "aaaa.0000.aaaa.0017"
+  recipe_path: "~/.irun/pkg/discord-flatpak/recipe.yml"
+
+install_method: "flatpak"
+
+flatpak:
+  package: "com.spotify.Client"
+
+dependencies:
+  flatpak-repo:
+    - "flathub"
+  runtime:
+    - "flatpak"
