@@ -1,4 +1,4 @@
-recipe_version: 1
+recipe_version: 3
 package:
   name: discord-flatpak
   version: 1.0.172
@@ -10,7 +10,7 @@ package:
 install_method: "flatpak"
 
 flatpak:
-  package: "org.discordapp.Discord"
+  package: "com.discordapp.Discord"
 
 dependencies:
   flatpak-repo:
