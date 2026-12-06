@@ -1,9 +1,9 @@
-recipe_version: 3
+recipe_version: 4
 package:
   name: discord-flatpak
   version: 1.0.172
   description: Talk, play and hang out.
-  author: "Dicsord | Irun Official"
+  author: "Discord | Irun Official"
   id: "aaaa.0000.aaaa.0016"
   recipe_path: "~/.irun/pkg/discord-flatpak/recipe.yml"
 
