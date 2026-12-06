@@ -21,8 +21,8 @@
       "last_refresh_recipe_version": "",
       "is_installed": ""
     },
-    "helium-browser": {
-      "name": "helium-browser",
+    "helium-browser-flatpak": {
+      "name": "helium-browser-flatpak",
       "last_refresh_version": "",
       "installed_recipe_version": "",
       "last_refresh_recipe_version": "",
@@ -77,8 +77,8 @@
       "last_refresh_recipe_version": "",
       "is_installed": ""
     },
-    "chromium": {
-      "name": "chromium",
+    "chromium-flatpak": {
+      "name": "chromium-flatpak",
       "last_refresh_version": "",
       "installed_recipe_version": "",
       "last_refresh_recipe_version": "",
@@ -98,8 +98,8 @@
       "last_refresh_recipe_version": "",
       "is_installed": ""
     },
-    "discord": {
-      "name": "discord",
+    "discord-flatpak": {
+      "name": "discord-flatpak",
       "last_refresh_version": "",
       "installed_recipe_version": "",
       "last_refresh_recipe_version": "",
