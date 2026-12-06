@@ -1,11 +1,11 @@
-recipe_version: 4
+recipe_version: 5
 package:
-  name: chromium
+  name: chromium-flatpak
   version: 158.0.0
   description: A lightweight browser that serves as a base for Chrome
   author: "Google | Irun Official"
   id: "aaaa.0000.aaaa.0013"
-  recipe_path: "~/.irun/pkg/chromium/chromium.yml"
+  recipe_path: "~/.irun/pkg/chromium-flatpak/recipe.yml"
 
 install_method: "flatpak"
 
