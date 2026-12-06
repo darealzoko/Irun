@@ -169,7 +169,7 @@ install_method: "" # this is the installation method. this tells irun whether to
 binary: # all of the following block is for downloading and installing the pre-made binary
   url: "" # this is the download URL. make sure to have a correct URL or else it will fail. it downloads in ~/.irun/tmp/
   additional_urls: [] # additional URLs, they are downloaded in ~/.irun/tmp/
-  sha256: "" # this is the sha256. there are currently no SHA256 verification so this don't matter if it is filled or not
+  sha256: "" # this is the sha256 verification.
   bin_install_steps: # here are the binary installation steps. keep in mind these commands are bash
     - "mkdir -p ~/.irun/pkg/mypackage/bin/" # recommended with every bin_install_steps to create the installation directory
     - "unzip ~/.irun/tmp/package.zip -d ~/.irun/pkg/mypackage/bin/" # this just unzips the pre-built binary to the package directory
