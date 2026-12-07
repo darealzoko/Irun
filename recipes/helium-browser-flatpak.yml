@@ -1,11 +1,11 @@
-recipe_version: 15
+recipe_version: 16
 package:
   name: helium-browser-flatpak
   version: 0.22.5.1
   description: A lightweight browser based on Chromium
   author: "Imput | Irun Official"
   id: "aaaa.0000.aaaa.0002"
-  recipe_path: "~/.irun/pkg/helium-browser/helium-browser.yml"
+  recipe_path: "~/.irun/pkg/helium-browser-flatpak/recipe.yml"
 
 install_method: "flatpak"
 
