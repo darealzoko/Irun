@@ -17,9 +17,3 @@ binary:
     - cp -r ~/.irun/tmp/VSCode-linux-x64/* ~/.irun/pkg/vscode/bin
     - sudo ln -sf ~/.irun/pkg/vscode/bin/code ~/.local/bin/code
     - sudo ln -sf ~/.irun/pkg/vscode/bin/code ~/.local/bin/vscode
-    
-dependencies:
-  runtime:
-    - ""
-  build:
-    - ""
