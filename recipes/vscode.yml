@@ -1,4 +1,4 @@
-recipe_version: 1
+recipe_version: 2
 package:
   name: vscode
   version: Unknown-Yet
@@ -9,7 +9,7 @@ package:
 install_method: "binary"
 
 binary:
-  url: "https://code.visualstudio.com/sha/download?build=stable&os=linux-x64"
+  url: "https://code.visualstudio.com/thank-you?dv=linux64&build=stable"
   additional_urls: []
   bin_install_steps:
     - mkdir ~/.irun/pkg/vscode/bin
