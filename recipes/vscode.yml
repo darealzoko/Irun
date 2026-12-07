@@ -1,4 +1,4 @@
-recipe_version: 2
+recipe_version: 1
 package:
   name: vscode
   version: Unknown-Yet
