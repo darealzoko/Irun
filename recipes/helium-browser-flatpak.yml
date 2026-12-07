@@ -1,7 +1,7 @@
-recipe_version: 16
+recipe_version: 17
 package:
   name: helium-browser-flatpak
-  version: 0.22.5.1
+  version: 0.22.7.1
   description: A lightweight browser based on Chromium
   author: "Imput | Irun Official"
   id: "aaaa.0000.aaaa.0002"
@@ -11,7 +11,7 @@ install_method: "flatpak"
 
 flatpak:
   package: "" # you can leave this empty if you don't use normal flatpak repo
-  custom-url: "https://github.com/ShyVortex/helium-flatpak/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.flatpak" # this line is optional to write, but when it's written, it will be used instead of the package name above and it will download the link in ~/.irun/tmp and execute a flatpak install ~/.irun/tmp/mypackage.flatpak
+  custom-url: "https://github.com/ShyVortex/helium-flatpak/releases/download/0.22.7.1/helium-0.22.7.1-x86_64.flatpak" # this line is optional to write, but when it's written, it will be used instead of the package name above and it will download the link in ~/.irun/tmp and execute a flatpak install ~/.irun/tmp/mypackage.flatpak
   remove_id: "net.imput.Helium"
 
 dependencies:
