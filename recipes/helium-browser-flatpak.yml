@@ -12,7 +12,7 @@ install_method: "flatpak"
 flatpak:
   package: "" # you can leave this empty if you don't use normal flatpak repo
   custom-url: "https://github.com/ShyVortex/helium-flatpak/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.flatpak" # this line is optional to write, but when it's written, it will be used instead of the package name above and it will download the link in ~/.irun/tmp and execute a flatpak install ~/.irun/tmp/mypackage.flatpak
-  app_id: "net.imput.Helium"
+  remove_id: "net.imput.Helium"
 
 dependencies:
   flatpak-repo:
