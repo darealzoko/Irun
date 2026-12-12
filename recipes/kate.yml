@@ -1,4 +1,4 @@
-recipe_version: 7
+recipe_version: 9
 package:
     name: kate
     version: 26.08.3
@@ -33,6 +33,7 @@ binary:
 source:
     #url: "https://github.com/KDE/kate/archive/refs/tags/v26.08.2.zip"
     #url: "https://github.com/KDE/kate.git"
+    url: "https://github.com/KDE/kate/archive/refs/tags/v26.08.3.zip"
     additional_urls:
         - "https://github.com/darealzoko/Irun/blob/main/desktops/kate.desktop"
         #- "https://github.com/KDE/kate/blob/master/CMakeLists.txt"
@@ -61,12 +62,11 @@ source:
 
     remove_files:
         - "/usr/local/bin/kate"
-        - "/usr/share/applications/kate.desktop"
+        - "$HOME/.local/share/applications/kate.desktop"
         - "$HOME/.irun/pkg/kate/*"
+        - "$HOME/.irun/icons/kate.png"
 
-dependecies:
-    runtime:
-        - ""
+dependencies:
     build:
         - "base-devel"
         - "cmake"
