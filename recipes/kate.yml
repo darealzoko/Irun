@@ -1,4 +1,4 @@
-recipe_version: 3
+recipe_version: 4
 package:
     name: kate
     version: 26.08.3
@@ -28,15 +28,20 @@ source:
         #- "echo Passing to the Installation process"
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/kate ~/.irun/pkg/kate/bin/kate"
         #- "mkdir -p ~/.irun/pkg/kate/bin/kf6"
-        - "mkdir -p ~/.irun/pkg/kate/icons/"
-        - "cp -r ~/.irun/tmp/kate.git/apps/kate/icons/unix/* ~/.irun/pkg/kate/icons/"
-        - "cp -r ~/.irun/tmp/kate.git/build-release/bin/* ~/.irun/pkg/kate/bin/"
+        - "install -Dm644 ~/.irun/tmp/kate.git/apps/kate/icons/unix/* ~/.irun/icons"
+        - "install -Dm755 ~/.irun/tmp/kate.git/build-release/bin/* ~/.irun/pkg/kate/bin/"
+        - "install -Dm755 ~/.irun/pkg/kate/bin/kate /usr/local/bin/kate"
         #- "cp -r ~/.irun/tmp/kate.git/build-release/bin/kf6/* ~/.irun/pkg/kate/bin/kf6/"
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/libkateprivate.so.26.11.70 ~/.irun/pkg/bin/libkateprivate.so.26.11.70"
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/libkateprivate.so ~/.irun/pkg/bin/libkateprivate.so"
         - "rm ~/.irun/pkg/kate/bin/kwrite"
-        - "cp ~/.irun/tmp/kate.desktop ~/.local/share/applications/kate.desktop"
+        - "install -Dm755 ~/.irun/tmp/kate.desktop /usr/share/applications/kate.desktop"
         - "kbuildsycoca6 --noincremental"
+
+    remove_files:
+        - "/usr/local/bin/kate"
+        - "/usr/share/applications/kate.desktop"
+        - "$HOME/.irun/pkg/kate/*"
 
 dependecies:
     runtime:
