@@ -1,4 +1,4 @@
-recipe_version: 6
+recipe_version: 7
 package:
     name: kate
     version: 26.08.3
@@ -23,6 +23,11 @@ binary:
         - "if [ -e /usr/local/bin/kate ] && [ ! -L /usr/local/bin/kate ]; then printf '%s\\n' 'Refusing to replace a non-symlink at /usr/local/bin/kate' >&2; exit 1; fi"
         - "sudo ln -sfn \"$HOME/.irun/pkg/kate/bin/kate\" /usr/local/bin/kate"
         - "install -Dm755 ~/.irun/tmp/kate.desktop ~/.local/share/applications/kate.desktop"
+    remove_files:
+        - "/usr/local/bin/kate"
+        - "$HOME/.local/share/applications/kate.desktop"
+        - "$HOME/.irun/pkg/kate/*
+        - "$HOME/.irun/icons/kate.png"
     
 # not working
 source:
