@@ -1,7 +1,7 @@
-recipe_version: 11
+recipe_version: 12
 package:
   name: firefox
-  version: 161.0
+  version: 162.0
   description: "Firefox Browser, by Mozilla."
   author: "Mozilla | Irun Official"
   id: "aaaa.0000.aaaa.0005"
@@ -10,7 +10,8 @@ install_method: "binary"
 
 binary:
   url: "https://download.mozilla.org/?product=firefox-latest-ssl&os=linux64"
-  additional_urls: []
+  additional_urls:
+    - "https://github.com/darealzoko/Irun/blob/main/desktops/firefox.desktop"
   sha256: ""
   bin_install_steps:
     - "mkdir -p ~/.irun/tmp/firefox/"
@@ -19,4 +20,6 @@ binary:
     - "cp -r ~/.irun/tmp/firefox/* ~/.irun/pkg/firefox/bin/"
     - "if [ -e /usr/local/bin/firefox ]; then sudo rm -f /usr/local/bin/firefox; fi"
     - "sudo ln -s ~/.irun/pkg/firefox/bin/firefox /usr/local/bin/firefox"
+    - "if [ -e /usr/share/applications/firefox.desktop ]; then sudo rm -f /usr/share/applications/firefox.desktop; fi"
+    - "sudo ln -s ~/.irun/tmp/firefox.desktop /usr/share/applications/firefox.desktop"
 dependencies:
