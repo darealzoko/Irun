@@ -1,4 +1,4 @@
-recipe_version: 4
+recipe_version: 6
 package:
     name: kate
     version: 26.08.3
@@ -7,11 +7,27 @@ package:
     id: "aaaa.0000.aaaa.0003"
     recipe_path: "~/.irun/pkg/kate/kate.yml"
 
-install_method: "source"
+install_method: "binary"
 
+binary:
+    url: "https://github.com/darealzoko/Irun/blob/main/precompiled/kate"
+    additional_urls:
+        - "https://github.com/darealzoko/Irun/blob/main/desktops/kate.desktop"
+        - "https://github.com/KDE/kate/blob/master/apps/kate/icons/unix/128-apps-kate.png"
+    sha256: ""
+    bin_install_steps:
+        - "mkdir -p ~/.irun/pkg/kate/bin"
+        - "install -Dm755 ~/.irun/tmp/kate ~/.irun/pkg/kate/bin/kate"
+        - "install -Dm644 ~/.irun/tmp/128-apps-kate.png ~/.irun/icons/kate.png"
+        - "install -Dm644 ~/.irun/icons/kate.png ~/.local/share/icons/hicolor/128x128/apps/kate.png"
+        - "if [ -e /usr/local/bin/kate ] && [ ! -L /usr/local/bin/kate ]; then printf '%s\\n' 'Refusing to replace a non-symlink at /usr/local/bin/kate' >&2; exit 1; fi"
+        - "sudo ln -sfn \"$HOME/.irun/pkg/kate/bin/kate\" /usr/local/bin/kate"
+        - "install -Dm755 ~/.irun/tmp/kate.desktop ~/.local/share/applications/kate.desktop"
+    
+# not working
 source:
     #url: "https://github.com/KDE/kate/archive/refs/tags/v26.08.2.zip"
-    url: "https://github.com/KDE/kate.git"
+    #url: "https://github.com/KDE/kate.git"
     additional_urls:
         - "https://github.com/darealzoko/Irun/blob/main/desktops/kate.desktop"
         #- "https://github.com/KDE/kate/blob/master/CMakeLists.txt"
