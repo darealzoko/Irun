@@ -26,7 +26,7 @@ binary:
     remove_files:
         - "/usr/local/bin/kate"
         - "$HOME/.local/share/applications/kate.desktop"
-        - "$HOME/.irun/pkg/kate/*
+        - "$HOME/.irun/pkg/kate/*"
         - "$HOME/.irun/icons/kate.png"
     
 # not working
