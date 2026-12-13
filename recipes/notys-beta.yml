@@ -1,7 +1,7 @@
-recipe_version: 6
+recipe_version: 7
 package:
   name: Notys-Beta
-  version: 1.11.0.b3
+  version: 1.11.0.b4
   description: note app
   author: "_zoko | Irun Official"
   id: "aaaa.0000.aaaa.0009"
@@ -9,9 +9,9 @@ package:
 install_method: "source"
 
 source:
-  url: "https://github.com/darealzoko/Notys/releases/download/v1.11.0.b3/Notys-build-env-1.11.0-Beta3.zip"
+  url: "https://github.com/darealzoko/Notys/releases/tag/v1.11.0.b4/download/Notys-build-env-1.11.0-Beta4.zip"
   additional_urls: []
-  sha256: "0e84086a56bbebfc5c76fb040af2ee2f585dbb712b2ab8e13daff5f035ec84d5"
+  sha256: "1f70374cb610806a681b046e2e7475e1ecee2e18f6d0ae3e3d763caf05ad1bd2"
   build_steps:
     - "mkdir ~/.irun/tmp/notys-beta"
     - "unzip ~/.irun/tmp/Notys-build-env-1.11.0-Beta3.zip -d ~/.irun/tmp/notys-beta/"
