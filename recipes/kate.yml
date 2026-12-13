@@ -1,4 +1,4 @@
-recipe_version: 16
+recipe_version: 17
 package:
     name: kate
     version: 26.08.3
