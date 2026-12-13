@@ -18,8 +18,8 @@ source:
     - "cd ~/.irun/tmp/notys-beta/Notys"
     - "python3 -m pip install --upgrade pip --break-system-packages"
     - "ls -la"
-    - "python3 -m pip install -r notys-beta/Notys/requirements.txt pyinstaller ctk --break-system-packages"
-    - "python3 -m PyInstaller --noconfirm notys-beta/Notys/Notys.spec"
+    - "python3 -m pip install -r ~/.irun/tmp/notys-beta/Notys/requirements.txt pyinstaller ctk --break-system-packages"
+    - "python3 -m PyInstaller --noconfirm ~/.irun/tmp/notys-beta/Notys/Notys.spec"
   install_steps:
     - "mkdir -p ~/.irun/pkg/notys-beta/bin/"
     - "mv ~/.irun/tmp/notys-beta/Notys/dist/Notys/* ~/.irun/pkg/notys-beta/bin/"
