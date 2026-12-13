@@ -1,4 +1,4 @@
-recipe_version: 14
+recipe_version: 15
 package:
     name: kate
     version: 26.08.3
@@ -46,8 +46,7 @@ source:
         - "cd ~/.irun/tmp/kate.git"
         - "mkdir -p ~/.irun/pkg/kate/bin/"
         - "cmake --preset release -S ~/.irun/tmp/kate.git"
-        - "cd build-release"
-        - "cmake --build build-release --parallel $(nproc)"
+        - "cmake --build ~/.irun/tmp/kate.git/build-release --parallel $(ncproc)"
     install_steps:
         #- "echo Passing to the Installation process"
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/kate ~/.irun/pkg/kate/bin/kate"
