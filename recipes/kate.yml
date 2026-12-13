@@ -41,6 +41,7 @@ source:
     sha256: ""
     build_steps:
         #- "echo Passing to the Compilation process"
+        - "unzip ~/.irun/tmp/v26.08.3.zip ~/.irun/tmp/kate.git
         - "cd ~/.irun/tmp/kate.git"
         - "mkdir -p ~/.irun/pkg/kate/bin/"
         - "cmake --preset release"
