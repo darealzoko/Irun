@@ -1,4 +1,4 @@
-recipe_version: 17
+recipe_version: 18
 package:
     name: kate
     version: 26.08.3
@@ -52,7 +52,7 @@ source:
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/kate ~/.irun/pkg/kate/bin/kate"
         #- "mkdir -p ~/.irun/pkg/kate/bin/kf6"
         - "install -Dm644 ~/.irun/tmp/kate.git/apps/kate/icons/unix/* ~/.irun/icons"
-        - "cp ~/.irun/tmp/kate.git/build-release/bin/* ~/.irun/pkg/kate/bin/"
+        - "cp -r ~/.irun/tmp/kate.git/build-release/bin/* ~/.irun/pkg/kate/bin/"
         - "sudo chmod 755 ~/.irun/tmp/kate/bin/kate"
         - "sudo ln -sfn \"$HOME/.irun/pkg/kate/bin/kate\" /usr/local/bin/kate"
         #- "cp -r ~/.irun/tmp/kate.git/build-release/bin/kf6/* ~/.irun/pkg/kate/bin/kf6/"
