@@ -1,4 +1,4 @@
-recipe_version: 10
+recipe_version: 11
 package:
   name: Notys-Beta
   version: 1.11.0.b4
@@ -17,8 +17,8 @@ binary:
     - "unzip ~/.irun/tmp/notys"
     - "mkdir -p ~/.irun/pkg/notys-beta/bin"
     - "mkdir -p ~/.local/share/applications"
-    - "install -Dm755 ~/.irun/tmp/notys/Notys ~/.irun/pkg/notys-beta/bin/notys"
-    - "mv ~/.irun/tmp/notys/_internal ~/.irun/pkg/notys-beta/bin/_internal"
+    - "install -Dm755 ~/.irun/tmp/Notys/Notys ~/.irun/pkg/notys-beta/bin/notys"
+    - "mv ~/.irun/tmp/Notys/_internal ~/.irun/pkg/notys-beta/bin/_internal"
     - "sudo ln -sfn ~/.irun/pkg/notys-beta/bin/notys /usr/local/bin/notys-beta"
   remove_files:
     - "$HOME/.irun/pkg/notys-beta"
