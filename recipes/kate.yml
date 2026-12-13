@@ -1,4 +1,4 @@
-recipe_version: 11
+recipe_version: 12
 package:
     name: kate
     version: 26.08.3
@@ -41,7 +41,7 @@ source:
     sha256: ""
     build_steps:
         #- "echo Passing to the Compilation process"
-        - "unzip ~/.irun/tmp/v26.08.3.zip ~/.irun/tmp/kate.git"
+        - "unzip ~/.irun/tmp/v26.08.3.zip -d ~/.irun/tmp/kate.git"
         - "cd ~/.irun/tmp/kate.git"
         - "mkdir -p ~/.irun/pkg/kate/bin/"
         - "cmake --preset release"
