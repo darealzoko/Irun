@@ -1,4 +1,4 @@
-recipe_version: 21
+recipe_version: 22
 package:
     name: kate
     version: 26.08.3
@@ -59,8 +59,8 @@ source:
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/libkateprivate.so.26.11.70 ~/.irun/pkg/bin/libkateprivate.so.26.11.70"
         #- "cp ~/.irun/tmp/kate.git/build-release/bin/libkateprivate.so ~/.irun/pkg/bin/libkateprivate.so"
         - "rm ~/.irun/pkg/kate/bin/kwrite"
-        - "install -Dm755 ~/.irun/tmp/kate.desktop /usr/share/applications/kate.desktop"
-        - "kbuildsycoca6 --noincremental"
+        - "sudo install -Dm755 ~/.irun/tmp/kate.desktop /usr/share/applications/kate.desktop"
+        #- "kbuildsycoca6 --noincremental"
 
     remove_files:
         - "/usr/local/bin/kate"
