@@ -1,4 +1,4 @@
-recipe_version: 8
+recipe_version: 9
 package:
   name: Notys-Beta
   version: 1.11.0.b4
@@ -14,7 +14,7 @@ source:
   sha256: "1f70374cb610806a681b046e2e7475e1ecee2e18f6d0ae3e3d763caf05ad1bd1"
   build_steps:
     - "mkdir ~/.irun/tmp/notys-beta"
-    - "unzip ~/.irun/tmp/Notys-build-env-1.11.0-Beta3.zip -d ~/.irun/tmp/notys-beta/"
+    - "unzip ~/.irun/tmp/Notys-build-env-1.11.0-Beta4.zip -d ~/.irun/tmp/notys-beta/"
     - "cd ~/.irun/tmp/notys-beta/Notys"
     - "python3 -m pip install --upgrade pip --break-system-packages"
     - "ls -la"
@@ -23,6 +23,7 @@ source:
   install_steps:
     - "mkdir -p ~/.irun/pkg/notys-beta/bin/"
     - "mv ~/.irun/tmp/notys-beta/Notys/dist/Notys/* ~/.irun/pkg/notys-beta/bin/"
+    - "sudo ln -sfn ~/.irun/pkg/notys-beta/bin/Notys /usr/local/bin/NotysBeta"
       
 dependencies:
   runtime:
