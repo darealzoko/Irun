@@ -60,6 +60,7 @@ Before using or creating recipes with Irun, make sure your system has the follow
 - tar
 - unzip
 - pip
+  extra-cmake-modules
 
 ## Arch Linux Package Names
 - yaml
@@ -73,6 +74,7 @@ Before using or creating recipes with Irun, make sure your system has the follow
 - tar
 - unzip
 - desktop-file-utils
+- extra-cmake-modules
 
 ---
 
