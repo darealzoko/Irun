@@ -9,7 +9,7 @@ package:
 install_method: "source"
 
 source:
-  url: "https://github.com/darealzoko/Notys/releases/tag/v1.11.0.b4/download/Notys-build-env-1.11.0-Beta4.zip"
+  url: "https://github.com/darealzoko/Notys/releases/download/v1.11.0.b4/Notys-build-env-1.11.0-Beta4.zip"
   additional_urls: []
   sha256: "1f70374cb610806a681b046e2e7475e1ecee2e18f6d0ae3e3d763caf05ad1bd1"
   build_steps:
