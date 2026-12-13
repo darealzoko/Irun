@@ -1,4 +1,4 @@
-recipe_version: 9
+recipe_version: 10
 package:
   name: Notys-Beta
   version: 1.11.0.b4
@@ -6,7 +6,23 @@ package:
   author: "_zoko | Irun Official"
   id: "aaaa.0000.aaaa.0009"
 
-install_method: "source"
+install_method: "binary"
+
+binary:
+  url: "https://github.com/darealzoko/Notys/releases/download/v1.11.0.b4/Notys-Linux-1.11.0-Beta4.zip"
+  addtional_urls: []
+  sha256: "2722ca1a413625b43a7bf94bc9b942826a0f5d2b7bb2dfb39fc1431c3e36ed04"
+  bin_install_steps:
+    - "mv ~/.irun/tmp/Notys-Linux-1.11.0-Beta4.zip ~/.irun/tmp/notys.zip"
+    - "unzip ~/.irun/tmp/notys"
+    - "mkdir -p ~/.irun/pkg/notys-beta/bin"
+    - "mkdir -p ~/.local/share/applications"
+    - "install -Dm755 ~/.irun/tmp/notys/Notys ~/.irun/pkg/notys-beta/bin/notys"
+    - "mv ~/.irun/tmp/notys/_internal ~/.irun/pkg/notys-beta/bin/_internal"
+    - "sudo ln -sfn ~/.irun/pkg/notys-beta/bin/notys /usr/local/bin/notys-beta"
+  remove_files:
+    - "$HOME/.irun/pkg/notys-beta"
+    - "/usr/local/bin/notys-beta"
 
 source:
   url: "https://github.com/darealzoko/Notys/releases/download/v1.11.0.b4/Notys-build-env-1.11.0-Beta4.zip"
