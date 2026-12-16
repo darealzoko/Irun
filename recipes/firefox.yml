@@ -1,7 +1,7 @@
-recipe_version: 16
+recipe_version: 17
 package:
   name: firefox
-  version: 162.0
+  version: 162.0.1
   description: "Firefox Browser, by Mozilla."
   author: "Mozilla | Irun Official"
   id: "aaaa.0000.aaaa.0005"
