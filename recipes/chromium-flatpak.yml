@@ -1,7 +1,7 @@
-recipe_version: 5
+recipe_version: 6
 package:
   name: chromium-flatpak
-  version: 158.0.0
+  version: 159.0.8154.107
   description: A lightweight browser that serves as a base for Chrome
   author: "Google | Irun Official"
   id: "aaaa.0000.aaaa.0013"
