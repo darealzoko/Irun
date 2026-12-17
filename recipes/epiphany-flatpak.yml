@@ -1,0 +1,19 @@
+recipe_version: 1
+package:
+  name: epiphany-flatpak
+  version: 50
+  description: "Browser the web on the lightweight web browser from GNOME"
+  author: "GNOME | Irun Official"
+  id: "aaaa.0000.aaaa.0018"
+  recipe_path: "~/.irun/pkg/epiphany-flatpak/recipe.yml"
+
+install_method: "flatpak"
+
+flatpak:
+  package: "org.gnome.Epiphany"
+
+dependencies:
+  flatpak-repo:
+    - "flathub"
+  runtime:
+    - "flatpak"
