@@ -1,0 +1,18 @@
+recipe_version: 1
+package:
+  name: "vscode"
+  version: 1.151.0
+  description: "Visual Studio Code by MicroSlop"
+  author: "MicroSlop | Irun Official"
+  recipe_path: "~/.irun/pkg/vscode-flatpak/recipe.yml"
+
+install_method: "flatpak"
+
+flatpak:
+  package: "org.visualstudio.code"
+
+dependencies:
+  flatpak-repo:
+    - "flathub"
+  runtime:
+    - "flatpak"
