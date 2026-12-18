@@ -1,4 +1,4 @@
-recipe_version: 2
+recipe_version: 3
 package:
   name: "vscode-flatpak"
   version: 1.151.0
@@ -10,7 +10,7 @@ package:
 install_method: "flatpak"
 
 flatpak:
-  package: "org.visualstudio.code"
+  package: "com.visualstudio.code"
 
 dependencies:
   flatpak-repo:
