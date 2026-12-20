@@ -1,0 +1,20 @@
+recipe_version: 1
+package:
+  name: r2modman
+  version: 3.2.22
+  author: "R2MODMAN | Irun Official"
+  description: "App to mod games"
+  id: aaaa.0000.aaaa.0019
+  recipe_path: "~/.irun/pkg/r2modman/recipe.yml"
+
+install_method: "flatpak"
+
+flatpak:
+  custom-url: "https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman.flatpak"
+  remove_id: "io.github.ebkr.r2modman"
+
+dependencies:
+  flatpak-repo:
+    - "flathub"
+  runtime:
+    - "flatpak"
